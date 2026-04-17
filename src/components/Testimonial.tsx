@@ -1,0 +1,43 @@
+import ScrollReveal from "./ScrollReveal";
+import { Quote } from "lucide-react";
+
+export default function Testimonial() {
+  return (
+    <section className="py-24 md:py-32 bg-primary relative overflow-hidden">
+      {/* Subtle background texture */}
+      <div className="absolute inset-0 opacity-[0.03]">
+        <div
+          className="absolute inset-0"
+          style={{
+            backgroundImage: `radial-gradient(circle at 1px 1px, rgba(255,255,255,0.4) 1px, transparent 0)`,
+            backgroundSize: "40px 40px",
+          }}
+        />
+      </div>
+
+      <div className="relative z-10 max-w-4xl mx-auto px-6">
+        <ScrollReveal>
+          <div className="text-center">
+            <Quote
+              size={36}
+              className="text-accent/30 mx-auto mb-8"
+              strokeWidth={1}
+            />
+            <blockquote className="text-xl md:text-2xl lg:text-3xl font-light text-white/90 leading-relaxed mb-10">
+              &ldquo;The best broadcast infrastructure is invisible to the people who use it every day.
+              It just works&mdash;reliably, intuitively, and at scale. That&apos;s what I design for.&rdquo;
+            </blockquote>
+            <div className="flex items-center justify-center gap-4">
+              <div className="w-10 h-px bg-accent/40" />
+              <div>
+                <p className="text-sm font-medium text-white">Zachary Gaetano</p>
+                <p className="text-xs text-neutral-500">Principal Systems Designer</p>
+              </div>
+              <div className="w-10 h-px bg-accent/40" />
+            </div>
+          </div>
+        </ScrollReveal>
+      </div>
+    </section>
+  );
+}
